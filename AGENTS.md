@@ -13,6 +13,7 @@
 |---|---|---|---|---|---|
 
 | 2026-12-05 UTC (genaue Startzeit nicht erfasst) | ChatGPT GPT-6.2 | MIKRO-CLIP-01 | 20c1e2c45e562e498cb3a5e264f6a67a67dbdbb5 | Ausschließlich sichtbare, freiwillige Notiz-Übergabe an POSER Clip; keine Aufnahme-/Replay-Änderung | IN_PROGRESS – isolierter Review, kein aktiver Claim bekannt |
+| 2026-12-05 UTC | ChatGPT GPT-6.2 | MIKRO-CLIP-01 | 726c6d43c72356af6998347f8a80f359a6fac4f2 | Explizite Notiz-Übergabe, MainActivity.java und README.md | REVIEW – Build/Gerätetest NOT RUN; keine Änderung der Makroaufnahme/-wiedergabe; unabhängige Prüfung erforderlich |
 <!-- /POSER-CI:v1 -->
 
 <!-- POSER-SNAKE:v2 -->
