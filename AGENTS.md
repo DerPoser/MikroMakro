@@ -11,6 +11,8 @@
 ### Stempeluhr (Fallback)
 | UTC | Agent/Modell | Task | Start-SHA | Scope | Status / Evidenz |
 |---|---|---|---|---|---|
+
+| 2026-12-05 UTC (genaue Startzeit nicht erfasst) | ChatGPT GPT-6.2 | MIKRO-CLIP-01 | 20c1e2c45e562e498cb3a5e264f6a67a67dbdbb5 | Ausschließlich sichtbare, freiwillige Notiz-Übergabe an POSER Clip; keine Aufnahme-/Replay-Änderung | IN_PROGRESS – isolierter Review, kein aktiver Claim bekannt |
 <!-- /POSER-CI:v1 -->
 
 <!-- POSER-SNAKE:v2 -->
