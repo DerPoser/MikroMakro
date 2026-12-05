@@ -21,3 +21,6 @@ Die gleiche Datei liegt auch unter `apk/MikroMakro.apk`.
 
 Hardware-Tasten nimmt Android ohne Root nicht auf. Zurück und Home sitzen auf der Leiste.
 Passwortfelder werden nicht gespeichert.
+
+## POSER Clip (optionaler Review-Stand)
+Ein Button pro Makro übergibt ausschließlich eine selbst verfasste Notiz an die private POSER-Clip-App zur manuellen Vorschau. Keine aufgenommenen Schritte, Texte, Koordinaten, Apps oder Logs; kein Netzwerkzugriff in MikroMakro. Keine automatische Wiedergabe oder Datenübernahme. POSER Clip muss separat installiert und gekoppelt sein. Build/Gerätetest noch offen.
