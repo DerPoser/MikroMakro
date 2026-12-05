@@ -94,7 +94,7 @@ public class MainActivity extends AppCompatActivity implements MakroService.List
         root.addView(title);
 
         TextView sub = text(
-                "Nimmt Tippen, Wischen und Schreiben pixelgenau auf und spielt genau diesen Ablauf wieder ab. Beliebig oft, mit festen oder zufälligen Pausen. Nichts verlässt das Handy.",
+                "Nimmt Tippen, Wischen und Schreiben pixelgenau auf und spielt genau diesen Ablauf wieder ab. Beliebig oft, mit festen oder zufälligen Pausen. Aufnahmen bleiben auf dem Handy. Freiwillig verfasste Notizen können separat an POSER Clip übergeben werden.",
                 15, 0xFFB7C9BE);
         sub.setPadding(0, dp(8), 0, dp(16));
         root.addView(sub);
@@ -437,7 +437,36 @@ public class MainActivity extends AppCompatActivity implements MakroService.List
         row.addView(ren);
         row.addView(del);
         box.addView(row);
+        Button share = button("Notiz an POSER Clip", false);
+        share.setOnClickListener(v -> shareClipNote(m));
+        box.addView(share);
         return box;
+    }
+
+    private void shareClipNote(Models.Macro m) {
+        EditText input = new EditText(this);
+        input.setTextColor(0xFFF4FFF8);
+        input.setHint("Eigene, nicht geheime Notiz zum Ablauf");
+        input.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_MULTI_LINE | InputType.TYPE_TEXT_FLAG_NO_SUGGESTIONS);
+        // Only user-authored text; never access recorded steps, text, logs or clipboard.
+        new AlertDialog.Builder(this)
+                .setTitle("Notiz zu " + m.name)
+                .setMessage("Nur den hier bewusst eingegebenen Text übergeben. POSER Clip zeigt vor dem Senden eine weitere Vorschau.")
+                .setView(padded(input))
+                .setNegativeButton("Abbrechen", null)
+                .setPositiveButton("Zur Vorschau", (dialog, which) -> {
+                    String note = input.getText().toString();
+                    if (note.trim().isEmpty()) return;
+                    Intent i = new Intent(Intent.ACTION_SEND);
+                    i.setType("text/plain");
+                    i.setPackage("company.agenticcoding.poserclip");
+                    i.putExtra(Intent.EXTRA_TEXT, note);
+                    try {
+                        startActivity(i);
+                    } catch (android.content.ActivityNotFoundException e) {
+                        statusView.setText("POSER Clip ist noch nicht installiert.");
+                    }
+                }).show();
     }
 
     private void rename(Models.Macro m, MakroService s) {
