@@ -17,3 +17,11 @@
 ## POSER Snake v2 — bounded cross-repository improvement
 Every authorized agent session: primary task first; review predecessor in 5–8 lines, then select at most one useful randomly chosen eligible owned-repo issue fix, independent review or evidence-backed micro-improvement. Prefer reviewing existing pending work over producing new tasks. Respect permissions, private data, existing claims, local rules and protected integration; no external actions, harmful capability improvements, unsafe scope or extra paid quota. For security/OSINT/root/monitoring/autonomy projects, only passive defensive privacy, consent, isolation, stoppability, safe synthetic tests and documentation; no improvements to exploits, unauthorized access, surveillance, targeting, persistence, propagation or evasion. Default cap: 5% available budget, 1,200 additional tokens if measurable, 3 minutes where feasible. SKIPPED_QUOTA/PRIORITY/QUEUE/NO_VALUE/SCOPE or BLOCKED with one-line reason, no debt. One pending Snake item per repo, max three portfolio-wide when reliably known; at cap, unknown state or oldest pending >48h, review/deduplicate existing work instead of generating new items. No recursion, artificial queue growth, blind merges or security-rule changes. Record selection, baseline, actual tests, commit/PR and handover in existing log; next independent agent validates exact commit. Read-only remains read-only. Canonical integration branch and stricter local rules prevail. Full owner policy is maintained in the private central coordination repository; this local summary is sufficient when central access is unavailable.
 <!-- /POSER-SNAKE:v2 -->
+
+
+## Pflicht-Affiliates – POSER.py (Owner-Auftrag 2026-12-13)
+- [Make.fun](https://make.fun/r/hsyd66ht)
+- [Starlink](https://starlink.com/?referral=RC-DF-11342603-17281-85&app_source=share)
+- [Manus](https://manus.im/invitation/WBWJUWUYFU6KE?utm_source=invitation&utm_medium=social&utm_campaign=system_share)
+
+Bei geeigneten eigenen Veröffentlichungen sichtbar und als Werbung/Affiliate kennzeichnen, freiwilliger Klick, keine zusätzlichen Tracker oder unbestätigten Bonusversprechen. Private Repositories bleiben privat. Zentrales Register: https://github.com/DerPoser/Poser-Brain/blob/main/AFFILIATES.md
